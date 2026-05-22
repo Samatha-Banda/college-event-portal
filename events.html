@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Event Portal - Event Details</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #f4f4f9;
+        }
+        /* nav fixed for few pages */
+        .navbar{
+            margin:0px;
+            padding: 0px;
+        }
+        .navs {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #333;
+  }
+  
+  .nav-element {
+    float: right;
+  }
+  
+  .nav-element:last-child {
+    border-right: none;
+  }
+  
+  .nav-element a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+  }
+  
+  .nav-element a:hover:not(.active) {
+    background-color: #111;
+  }
+  /* original page css */
+        .event-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        .event-card {
+            background-color: #fff;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+            width: 300px;
+        }
+        .event-image {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+        .event-details {
+            padding: 15px;
+        }
+        .event-details h3 {
+            margin: 0 0 10px;
+        }
+        .event-details p {
+            margin: 5px 0;
+            color: #555;
+        }
+        .register-button {
+            background-color: #007bff;
+            color: white;
+            padding: 10px 15px;
+            text-align: center;
+            display: block;
+            text-decoration: none;
+            border-radius: 4px;
+            margin-top: 10px;
+        }
+        .register-button:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+    <!-- nav -->
+    <div class="navbar">
+        <ul class="navs">
+            <li class="nav-element" style="float:left"><a href="https://kitss.edu.in/" >College</a></li>
+
+            <li class="nav-element"><a href="aboutUs.html">About Us</a></li>
+            <li class="nav-element"><a href="contactUs.html">Contact</a></li>
+            <li class="nav-element"><a href="events.html">Event Details</a></li>
+            <li class="nav-element"><a href="homepage.html">Home</a></li>
+        </ul>
+    </div>
+    <h1>Event Details</h1>
+    <div class="event-container">
+
+        <!-- MLSA X MRCE -->
+        <div class="event-card">
+            <a href="posterpresentaation.jpg"><img src="posterpresentaation.jpg" alt="MLSA X MRCE" class="event-image"></a>
+            <div class="event-details">
+                <h3>Enigma Poster Presentation</h3>
+                <p>Date: 30 March 2026</p>
+                <p>Time: 10:00 - 3:00</p>
+                <p>Venue: Seminar Hall</p>
+                <p>Description:Develop, Design,present, etc.</p>
+                <a href="#" class="register-button" onclick="location.href='register.html'">Register</a>
+            </div>
+        </div>
+
+        <!--Verbofiesta 2025 tech -->
+        <div class="event-card">
+            <a href="circuit in a minute.jpg"><img src="circuit in a minute.jpg" alt="Verbofiesta 2025 tech" class="event-image"></a>
+            <div class="event-details">
+                <h3>Enigma 2026 Circuit in a minute </h3>
+                <p>Date: o1 April 2026</p>
+                <p>Time: 10:00 - 4:00</p>
+                <p>Venue: AEC/EDC Lab, ECE Block</p>
+                <p>Description: Components will be provided</p>
+                <a href="#" class="register-button" onclick="location.href='register.html'">Register</a>
+            </div>
+        </div>
+
+        <!-- Verbofiesta 2025 non tech- -->
+        <div class="event-card">
+            <a href="technical paper presentation.jpg"><img src="technical paper presentation.jpg" alt="Verbofiesta 2025 NOn Tech" class="event-image"></a>
+            <div class="event-details">
+                <h3>Technical Paper Presentation</h3>
+                <p>Date: 30 March 2026</p>
+                <p>Time:11:00 - 4:00</p>
+                <p>Venue: Seminar Hall</p>
+                <p>Description:Innovate, present, Inspire etc.</p>
+                <a href="#" class="register-button" onclick="location.href='register.html'">Register</a>
+            </div>
+        </div>
+
+        <!-- Tech Event -->
+        <div class="event-card">
+            <a href="startup ideas.jpg"><img src="startup ideas.jpg" alt="Tech Event" class="event-image"></a>
+            <div class="event-details">
+                <h3>Enigma Startup Ideas</h3>
+                <p>Date:01 April 2026</p>
+                <p>Time: 9:30 AM </p>
+                <p>Venue: Silver Jubliee Seminar Hall </p>
+                <p>Description: Open for all Branches</p>
+                <a href="#" class="register-button" onclick="location.href='register.html'">Register</a>
+            </div>
+        </div>
+
+        <!-- Non-Tech Event -->
+        <div class="event-card">
+            <a href="cultural.jpg"><img src="cultural.jpg" alt="Non-Tech Event" class="event-image"></a>
+            <div class="event-details">
+                <h3>Flashmob</h3>
+                <p>Date: 31 March 2026</p>
+                <p>Time: 1:00 PM</p>
+                <p>Venue:Basketball Court</p>
+                <p>Description: Show yp.Dance out. Rock On.Create a scence for Enigma-26!</p>
+                <a href="#" class="register-button" onclick="location.href='register.html'">Register</a>
+            </div>
+        </div>
+
+        <!-- Cultural Event -->
+        <div class="event-card">
+            <a href="kabaddi.jpg"><img src="kabaddi.jpg" alt="Cultural Event" class="event-image"></a>
+            <div class="event-details">
+                <h3>Sports</h3>
+                <p>Date: 25 March 2026</p>
+                <p>Time: 10:00 AM</p>
+                <p>Venue: KITS Playground</p>
+                <p>Description: participate in games and win cash & other rewards</p>
+                <a href="#" class="register-button" onclick="location.href='register.html'">Register</a>
+            </div>
+        </div>
+
+        
+<!--participate in games and win cash & other rewards-->
+<!--participate in Singing, Art & Craft, Mehendi, etc.-->
+    </div>
+</body>
+</html>
